@@ -1,0 +1,360 @@
+<head>
+  <title>⏰Last 48 Hours Until Free Bookings Close (London + Manchester)</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="x-apple-disable-message-reformatting">
+  <meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
+  <meta name="color-scheme" content="light only">
+  <meta name="supported-color-schemes" content="light only">
+  <style>
+    a[x-apple-data-detectors] {
+      color: inherit !important;
+      text-decoration: none !important;
+      border-bottom: 0 !important
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .btn {
+        color: #ffffff !important
+      }
+    }
+
+    [data-ogsc] .btn {
+      color: #ffffff !important
+    }
+
+    body,
+    table,
+    td,
+    p,
+    div {
+      margin: 0;
+      padding: 0;
+    }
+
+    img {
+      border: 0;
+      line-height: 100%;
+      vertical-align: middle;
+      -ms-interpolation-mode: bicubic;
+      display: block;
+    }
+
+    table {
+      border-collapse: collapse;
+      mso-table-lspace: 0pt;
+      mso-table-rspace: 0pt;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Full white background */
+    body {
+      background: #ffffff;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+      mso-line-height-rule: exactly;
+    }
+
+    /* Standard width for desktop to prevent "going over" */
+    .container {
+      width: 600px;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Desktop/Mobile Visibility Utility */
+    .desktop-only {
+      display: table-row;
+    }
+
+    .mobile-only {
+      display: none;
+      mso-hide: all;
+      max-height: 0;
+      overflow: hidden;
+    }
+
+    .why {
+      font-size: 72px;
+      line-height: 1;
+      font-weight: 700;
+      color: #4970c3;
+      word-break: break-word;
+    }
+
+    @media only screen and (max-width:600px) {
+
+      /* Full width on mobile only */
+      .container {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      td.stack,
+      .col {
+        display: block !important;
+        width: 100% !important;
+      }
+
+      .p-sm {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+      }
+
+      .center-sm {
+        text-align: center !important;
+      }
+
+      .img-center-sm {
+        margin: 0 auto !important;
+        display: block !important;
+      }
+
+      /* Switching Headers & Content */
+      .desktop-only {
+        display: none !important;
+      }
+
+      .mobile-only {
+        display: table-row !important;
+        max-height: none !important;
+        overflow: visible !important;
+        mso-hide: none !important;
+      }
+
+      .why {
+        font-size: 56px !important;
+        line-height: 60px !important;
+      }
+
+      .stack {
+        margin: auto;
+      }
+
+      /* Mobile Button Styles */
+      .mobile-btn {
+        display: block !important;
+        width: 100% !important;
+        padding: 16px 0 !important;
+        font-size: 18px !important;
+        text-align: center !important;
+        box-sizing: border-box !important;
+      }
+    }
+  </style>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+  <style class="zccustomstyles" type="text/css">
+    .ze_body {
+      font-family: Verdana, arial, Helvetica, sans-serif;
+      font-size: 13px;
+    }
+
+    table {
+      font-size: 100%
+    }
+  </style>
+</head>
+<body style=" -webkit-text-size-adjust: 100%; mso-line-height-rule: exactly; padding: 0;font-size: 13px;font-family: Arial, Helvetica, sans-serif; -webkit-text-size-adjust: 100%; mso-line-height-rule: exactly; padding: 0;background-color:#ffffff;margin: 0;-ms-text-size-adjust: 100%; -webkit-text-size-adjust: 100%; mso-line-height-rule: exactly; padding: 0; background-color:#ffffff; margin: 0; font-size: 13px; font-family: Arial, Helvetica, sans-serif;" class="ze_body">
+  <div style="margin: 0;padding: 0; margin: 0; display:none; max-height:0; overflow:hidden; mso-hide:all; font-size:1px; line-height:1px; color:#fff; opacity:0;"> Meet Turkish Dentists Face-to-face in London and Bristol </div>
+  <!-- Outer Table: Full width background -->
+  <table width="100%" style="border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size:100%; padding: 0;margin: 0;text-align: justify; font-size: 100%; margin: 0px; padding: 0px; border-collapse: collapse;" role="presentation" cellspacing="0" cellpadding="0" border="0" bgcolor="#ffffff">
+    <tbody>
+      <tr>
+        <td style="padding: 0;margin: 0; padding: 0;" align="center">
+          <!-- Inner Container: Constrained to 600px for desktop compliance -->
+          <table width="600" style=" max-width: 600px; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding: 0;margin: 0 auto; max-width: 600px;border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;width: 600px; border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding: 0; margin: 0 auto; max-width: 600px; background: #ffffff;" role="presentation" class="container" cellspacing="0" cellpadding="0" border="0" bgcolor="#ffffff" align="center">
+            <tbody>
+              <!-- DESKTOP HERO BANNER -->
+              <tr style="display: table-row;" class="desktop-only">
+                <td style="padding: 0;margin: 0; padding: 12px 24px;" class="p-sm" align="center">
+                  <table width="100%" style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding: 0; margin: 0; background: #f5f7fa; border-radius: 12px;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                      <tr>
+                        <td style="padding: 0;margin: 0; padding: 0;" align="center">
+                          <img width="600" style=" vertical-align: middle; display: block;line-height: 100%; vertical-align: middle; display: block;border: 0;-ms-interpolation-mode: bicubic; line-height: 100%; vertical-align: middle; display: block; border: 0; width: 100%; max-width: 600px; height: auto; border-radius: 12px;" src="https://images.assets-landingi.com/uc/e036db02-e4e2-4f9b-b43c-7ed19b830535/BannerUK0426.jpg" class="" alt="Ireland Consultation Tour">
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- MOBILE HERO BANNER -->
+              <tr style=" mso-hide: all; max-height: 0;overflow: hidden; mso-hide: all; max-height: 0;display: none; mso-hide: all; overflow: hidden; max-height: 0;" class="mobile-only">
+                <td style="padding: 0;margin: 0; padding: 12px 24px;" class="p-sm" align="center">
+                  <table width="100%" style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding: 0; margin: 0; background: #f5f7fa; border-radius: 12px;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                      <tr>
+                        <td style="padding: 0;margin: 0; padding: 0;" align="center">
+                          <img width="100%" style=" vertical-align: middle; display: block;line-height: 100%; vertical-align: middle; display: block;border: 0;-ms-interpolation-mode: bicubic; line-height: 100%; vertical-align: middle; display: block; border: 0; width: 100%; max-width: 100%; height: auto; border-radius: 12px;" src="https://stratus.campaign-image.com/images/17743527089282_bannermobile_zc_v5_2_907185000163623096.jpg" alt="Ireland Consultation Tour Mobile">
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- Intro Text -->
+              <tr>
+                <td style="margin: 0;padding:20px; text-align:center; font-family: Arial, Helvetica, sans-serif; font-size:16px; line-height:24px; color:#111827;"> We have a <strong>few spots left</strong> for our <strong>dental</strong> Q&As. This is where you can ask every single question you have and get a <strong>real price for your dental treatment in Turkey</strong>. You’ll meet your dentist <strong>1-on-1 for a 30-minute session</strong> to plan out exactly how your treatment in Turkey is going to work. </td>
+              </tr>
+              <!-- Bristol: DESKTOP BLOCK -->
+              <tr style="display: table-row;" class="desktop-only">
+                <td style="padding: 0;margin: 0; padding: 12px 24px;" class="p-sm" align="center">
+                  <table width="100%" style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding: 0; margin: 0; background: #f5f7fa; border-radius: 24px; table-layout: fixed;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                      <tr>
+                        <!-- Image Cell -->
+                        <td width="48%" valign="bottom" style="padding: 0;margin: 0; padding: 16px;" align="center">
+                          <img width="236" style=" vertical-align: middle; display: block;-ms-interpolation-mode: bicubic; vertical-align: middle; display: block;border: 0;line-height: 100%; vertical-align: middle; display: block; border: 0; width: 100%; max-width: 236px; height: auto; border-radius: 16px;" src="https://images.assets-landingi.com/uc/b39240b3-90fc-46e7-bd35-f79a89d357eb/bristolchair.png" alt="Bristol Event">
+                        </td>
+                        <!-- Text Cell -->
+                        <td width="52%" valign="bottom" style="padding: 0;margin: 0; padding: 16px 16px 16px 0; font-family: Arial, Helvetica, sans-serif;" align="left">
+                          <p style="margin: 0;padding: 0; margin: 0 0 6px 0; font-size: 26px; color: #111827; font-weight: bold; text-transform: uppercase; letter-spacing: 1px;">29 APRIL</p>
+                          <h1 style="margin: 0 0 8px 0; font-size: 44px; line-height: 1; color: #4970c3; font-weight: 700;">Bristol</h1>
+                          <p style="margin: 0;padding: 0; margin: 0 0 16px 0; font-size: 24px; line-height: 28px; color: #111827; font-weight: 700;">Private Meeting</p>
+                          <p style="margin: 0;padding: 0; margin: 0 0 24px 0; font-size: 16px; color: #111827;">30-minute 1-on-1 discussion with a Dentakay dentist</p>
+                          <a target="_blank" style=" color: inherit;text-decoration: none; color: inherit;display: inline-block; padding: 12px 24px; font-size: 18px; color: #ffffff; background: #4970c3; border-radius: 16px; font-weight: 600;" rel="noopener noreferrer" href="https://zbooking.us/yYbAL" class="btn">Book Bristol</a>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- Bristol: MOBILE BLOCK -->
+              <tr style=" mso-hide: all; max-height: 0;overflow: hidden; mso-hide: all; max-height: 0;display: none; mso-hide: all; overflow: hidden; max-height: 0;" class="mobile-only">
+                <td style="padding: 0;margin: 0; padding: 12px 24px;" class="p-sm" align="center">
+                  <table width="100%" style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; background: #f5f7fa; border-radius: 24px;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                      <tr>
+                        <td style="margin: 0;padding: 24px; text-align: center; font-family: Arial, Helvetica, sans-serif;">
+                          <p style="padding: 0;margin: 0;font-size: 22px; color: #111827; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 1px;">29 April</p>
+                          <h1 style="font-size: 38px; line-height: 40px; color: #4970c3; font-weight: 700; margin: 2px;">Bristol</h1>
+                          <img width="220" style=" line-height: 100%; vertical-align: middle; display: block;-ms-interpolation-mode: bicubic; line-height: 100%; vertical-align: middle; display: block;border: 0;margin: 20px auto; border-radius: 16px;" src="https://images.assets-landingi.com/uc/b39240b3-90fc-46e7-bd35-f79a89d357eb/bristolchair.png" class="img-center-sm" alt="Bristol">
+                          <p style="padding: 0;margin: 0;font-size: 22px; line-height: 26px; color: #111827; font-weight: 700; margin: 12px;">Private Meeting</p>
+                          <a target="_blank" style=" color: inherit;text-decoration: none; color: inherit;display: block; width: 100%; box-sizing: border-box; padding: 16px 24px; font-size: 18px; color: #ffffff; background: #4970c3; border-radius: 16px; font-weight: 600; text-decoration: none;" rel="noopener noreferrer" href="https://zbooking.us/yYbAL" class="mobile-btn">Book Bristol</a>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- London: DESKTOP BLOCK -->
+              <tr style="display: table-row;" class="desktop-only">
+                <td style="padding: 0;margin: 0; padding: 12px 24px;" class="p-sm" align="center">
+                  <table width="100%" style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding: 0; margin: 0; background: #f5f7fa; border-radius: 24px; table-layout: fixed;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                      <tr>
+                        <!-- Image Cell -->
+                        <td width="48%" valign="bottom" style="padding: 0;margin: 0; padding: 16px;" align="center">
+                          <img width="236" style=" vertical-align: middle; display: block;-ms-interpolation-mode: bicubic; vertical-align: middle; display: block;border: 0;line-height: 100%; vertical-align: middle; display: block; border: 0; width: 100%; max-width: 236px; height: auto; border-radius: 16px;" src="https://images.assets-landingi.com/uc/395571f9-62c8-4d0d-9b8b-5948f4e23f34/londonlchair.png" alt="London Event">
+                        </td>
+                        <!-- Text Cell -->
+                        <td width="52%" valign="bottom" style="padding: 0;margin: 0; padding: 16px 16px 16px 0; font-family: Arial, Helvetica, sans-serif;" align="left">
+                          <p style="text-align: -webkit-left; margin: 0;padding: 0; margin: 0 0 6px 0; font-size: 26px; color: #111827; font-weight: bold; text-transform: uppercase; letter-spacing: 1px;">
+                            <span style="text-align: justify;">30-1 May</span>
+                          </p>
+                          <h1 style="margin: 0 0 8px 0; font-size: 44px; line-height: 1; color: #4970c3; font-weight: 700;">London</h1>
+                          <p style="margin: 0;padding: 0; margin: 0 0 16px 0; font-size: 24px; line-height: 28px; color: #111827; font-weight: 700;">Private Meeting</p>
+                          <p style="margin: 0;padding: 0; margin: 0 0 24px 0; font-size: 16px; color: #111827;">Speak directly with a dentist about your treatment options and pricing</p>
+                          <!-- safer button layout -->
+                          <table style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; margin: 0;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                            <tbody>
+                              <tr>
+                                <td style="margin: 0;padding: 0 10px 0 0;" align="center">
+                                  <a target="_blank" style=" color: inherit;text-decoration: none; color: inherit;display: inline-block; padding: 12px 24px; font-size: 18px; color: #ffffff; background: #4970c3; border-radius: 16px; font-weight: 600;" rel="noopener noreferrer" href="https://zbooking.us/ULZ15" class="btn">Book April 30</a>
+                                </td>
+                                <td style="margin: 0;padding: 0;" align="center">
+                                  <a target="_blank" style=" color: inherit;text-decoration: none; color: inherit;display: inline-block; padding: 12px 24px; font-size: 18px; color: #ffffff; background: #4970c3; border-radius: 16px; font-weight: 600;" rel="noopener noreferrer" href="https://zbooking.us/eqI5r" class="btn">Book May 1</a>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- London: MOBILE BLOCK -->
+              <tr style=" mso-hide: all; max-height: 0;overflow: hidden; mso-hide: all; max-height: 0;display: none; mso-hide: all; overflow: hidden; max-height: 0;" class="mobile-only">
+                <td style="padding: 0;margin: 0; padding: 12px 24px;" class="p-sm" align="center">
+                  <table width="100%" style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; background: #f5f7fa; border-radius: 24px;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                      <tr>
+                        <td style="margin: 0;padding: 24px; text-align: center; font-family: Arial, Helvetica, sans-serif;">
+                          <p style="padding: 0;margin: 0;font-size: 22px; color: #111827; font-weight: bold; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 1px;">30 April - 1 May</p>
+                          <h1 style="font-size: 38px; line-height: 40px; color: #4970c3; font-weight: 700; margin: 2px;">London</h1>
+                          <img width="220" style=" line-height: 100%; vertical-align: middle; display: block;-ms-interpolation-mode: bicubic; line-height: 100%; vertical-align: middle; display: block;border: 0;margin: 20px auto; border-radius: 16px;" src="https://images.assets-landingi.com/uc/395571f9-62c8-4d0d-9b8b-5948f4e23f34/londonlchair.png" class="img-center-sm" alt="London">
+                          <p style="padding: 0;margin: 0;font-size: 22px; line-height: 26px; color: #111827; font-weight: 700; margin: 12px;">Private Meeting</p>
+                          <a target="_blank" style=" color: inherit;text-decoration: none; color: inherit;display: block; width: 100%; box-sizing: border-box; padding: 16px 24px; font-size: 18px; color: #ffffff; background: #4970c3; border-radius: 16px; font-weight: 600; text-decoration: none;" rel="noopener noreferrer" href="https://zbooking.us/ULZ15" class="mobile-btn">Book April 30</a>
+                          <a target="_blank" style=" color: inherit;text-decoration: none; color: inherit;display: block; width: 100%; box-sizing: border-box; padding: 16px 24px; font-size: 18px; color: #ffffff; background: #4970c3; border-radius: 16px; font-weight: 600; text-decoration: none; margin-top: 12px;" rel="noopener noreferrer" href="https://zbooking.us/eqI5r" class="mobile-btn">Book May 1</a>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- What to expect -->
+              <tr>
+                <td style="padding: 0;margin: 0; padding: 12px 24px;" class="p-sm">
+                  <table width="100%" style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding: 0; margin: 0; background: #fff; border-radius: 16px;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                      <tr>
+                        <td style="padding: 0;margin: 0; padding: 8px 20px; font-family: Arial, Helvetica, sans-serif;" align="center">
+                          <p style="margin: 0;padding: 0; margin: 0; font-size: 28px; line-height: 36px; color: #111827; font-weight: bold;">In your 30 minutes session:</p>
+                        </td>
+                      </tr>
+                      <tr>
+                        <td style="padding: 0;margin: 0; padding: 8px 40px 16px 40px; font-family: Arial, Helvetica, sans-serif;">
+                          <ul style="margin: 0; padding: 0; list-style: disc;">
+                            <li style="margin-bottom: 6px; font-size: 16px; color: #111827;">
+                              <strong>Talk to the dentist</strong> directly about your teeth and what’s bothering you.
+                            </li>
+                            <li style="margin-bottom: 6px; font-size: 16px; color: #111827;">Figure out what treatment you actually need. </li>
+                            <li style="margin-bottom: 6px; font-size: 16px; color: #111827;">Full travel and logistics walkthrough </li>
+                            <li style="margin-bottom: 6px; font-size: 16px; color: #111827;">Get a full treatment plan to take away with you. </li>
+                            <li>
+                              <strong style="color: #4970c3; font-size: 17px;">Free and purely informational</strong>
+                            </li>
+                          </ul>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+              <!-- Why Attend Split Block -->
+              <tr>
+                <td style="padding: 0;margin: 0; padding: 12px 24px;" class="p-sm" align="center">
+                  <table width="100%" style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding: 0; margin: 0; background: #f5f7fa; border-radius: 12px;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                      <tr>
+                        <td style="padding: 0;margin: 0; padding: 16px; border-radius: 12px;" bgcolor="#f5f7fa">
+                          <table width="100%" style=" mso-table-rspace: 0pt; padding: 0;mso-table-lspace: 0pt; mso-table-rspace: 0pt;font-size: 100%; padding: 0;margin: 0;border-collapse: collapse; mso-table-lspace: 0pt; mso-table-rspace: 0pt; padding: 0; margin: 0; table-layout: fixed;" role="presentation" cellspacing="0" cellpadding="0" border="0">
+                            <tbody>
+                              <tr>
+                                <td width="48%" valign="center" style="padding: 0;margin: 0; padding: 10px 6px;" class="stack" align="left">
+                                  <p style=" word-break: break-word; font-weight: 700; color: #4970c3; padding: 0;font-size: 72px; word-break: break-word; font-weight: 700; color: #4970c3; padding: 0;margin: 0;line-height: 1.05; word-break: break-word; font-weight: 700; color: #4970c3; padding: 0; margin: 0; font-size: 55px;" class="why">Why <br>attend? </p>
+                                </td>
+                                <td width="52%" valign="top" style="padding: 0;margin: 0; padding: 0 0 0 12px;" class="stack" align="left">
+                                  <p style="margin: 0;padding: 0; margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 24px; color: #111827;"> Because 30 minutes talking to a dentist is worth months of searching things online. It’s about trust. You get to meet the people who will actually be fixing your teeth face-to-face. It gives you the confidence of knowing exactly who is looking after you before you even book a flight. </p>
+                                </td>
+                              </tr>
+                            </tbody>
+                          </table>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</body>
